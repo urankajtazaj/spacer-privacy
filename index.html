@@ -5,30 +5,68 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spacer Privacy Policy</title>
 <style>
-  body { font: 16px/1.6 system-ui, sans-serif; max-width: 680px; margin: 2rem auto; padding: 0 1rem; color: #222; }
-  h1 { font-size: 1.6rem; }
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color: #222; background: #fff; margin: 0; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 20px 56px; }
+  h1 { font-size: 1.7rem; margin-bottom: 0; }
   h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  .meta { color: #666; margin-top: .25rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: left; padding: 6px 8px; border: 1px solid #ccc; vertical-align: top; }
+  th { background: #f3f3f3; }
 </style>
 </head>
 <body>
+<main>
 <h1>Spacer Privacy Policy</h1>
-<p>Last updated: December 8, 2026</p>
+<p class="meta">Last updated: 14 December 2026</p>
 
-<p>Spacer ("the game") is a mobile game for Android. This policy explains what information the game uses.</p>
+<p>Spacer is a vertical space shooter for Android and iOS. This page explains what the app collects, why, and how you can delete it. The short version: <strong>if you play without signing in, we collect no personal data. If you sign in with Google, we store your name, email, game stats and how you play, and you can delete all of it from inside the game.</strong></p>
 
-<h2>Information we collect</h2>
-<p>We do not collect, store or share any personal information. The game has no accounts, no ads and no analytics. Your settings and best scores are stored only on your device.</p>
+<h2>1. Playing without an account</h2>
+<p>Signing in is optional. If you skip it, your progress, rank, medals and settings are stored only on your device. We do not receive them, and the app sends no analytics or profile data to us.</p>
 
-<h2>Google Play Games Services</h2>
-<p>The game uses Google Play Games Services for the leaderboard and achievements. If you choose to sign in, Google shares your Play Games profile (such as your player name and ID) with the game, and the game sends your score and achievement progress to Google so they can be shown on the leaderboard and in your achievements. This data is handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We do not receive or keep a copy of it. You can use the game without signing in.</p>
+<h2>2. If you sign in with Google</h2>
+<p>When you choose "Sign in with Google", the app uses Google Sign-In through Firebase Authentication. From then on, the app collects:</p>
+<table>
+  <tr><th>Data</th><th>What it is</th><th>Why</th></tr>
+  <tr><td>Account details</td><td>Your Google name, email address and a unique account ID</td><td>To identify your profile and let you manage or delete it</td></tr>
+  <tr><td>Game stats</td><td>Kills, bosses beaten, furthest planet, runs played, best score, time played, longest run, XP, rank, selected ship and its perk, ships unlocked, number of medals</td><td>To keep a record of your progress and to understand how the game is played</td></tr>
+  <tr><td>Usage events</td><td>When you sign in, start a run, end a run (score, planet, kills, length, whether you died or quit, and what hit you), beat a boss, rank up, choose or skip an upgrade, or leave the app mid-run</td><td>To balance the game and find where players get stuck</td></tr>
+  <tr><td>Device and app data</td><td>Collected automatically by Firebase Analytics: device model, operating system version, app version, country or region, and an app-instance identifier</td><td>Standard analytics, such as sessions and returning players</td></tr>
+</table>
+<p>Usage events and device data are collected only while you are signed in. They are not collected if you skip sign-in, and collection stops when you sign out.</p>
 
-<h2>Children</h2>
-<p>The game does not knowingly collect information from anyone, including children.</p>
+<h2>3. Where your data is stored</h2>
+<p>Your profile and stats are stored in Google Firebase (Authentication and Cloud Firestore) under your account ID. Security rules allow only you to read, change or delete your own profile. Usage events are processed by Google Analytics for Firebase. Google acts as our service provider for this data; see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
 
-<h2>Changes</h2>
-<p>If this policy changes, the updated version will be posted on this page with a new date.</p>
+<h2>4. Google Play Games (Android)</h2>
+<p>The Android version can use Google Play Games Services for leaderboards and achievements. This is a separate Google service with its own sign-in and privacy terms, and it is not stored by us.</p>
 
-<h2>Contact</h2>
-<p>Questions about this policy: <a href="mailto:ukajtazi@gmail.com">ukajtazi@gmail.com</a></p>
+<h2>5. What we do not do</h2>
+<ul>
+  <li>We do not show ads and do not use advertising identifiers.</li>
+  <li>We do not sell your data or share it with third parties for their own purposes.</li>
+  <li>We do not collect your precise location, contacts, photos or microphone data.</li>
+</ul>
+
+<h2>6. Deleting your data</h2>
+<p>In the game, open <strong>Setup</strong>, then tap <strong>Delete my data</strong> and confirm. This deletes your profile document and your sign-in account. Progress stored on your device stays on your device. Usage events already sent are not linked to your name or email, and are removed automatically by Google Analytics after its retention period (up to 14 months). Signing out stops all further collection.</p>
+<p>You can also ask us to delete your data by email (see Contact below).</p>
+
+<h2>7. Retention</h2>
+<p>Your profile is kept until you delete it or ask us to. If you stop using the game, we may remove inactive profiles.</p>
+
+<h2>8. Children</h2>
+<p>Spacer is not directed at children under 13, and we do not knowingly collect personal data from them. If you believe a child has signed in, contact us and we will delete the data.</p>
+
+<h2>9. Your rights</h2>
+<p>Depending on where you live, you may have the right to access, correct, export or delete your data, or to object to its use. You can use the in-game delete option or contact us.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If we change what the app collects, we will update this page and the date above. For significant changes, we will also tell you in the app.</p>
+
+<h2>11. Contact</h2>
+<p>Uran Kajtazaj<br>Email: <a href="mailto:ukajtazi@gmail.com">ukajtazi@gmail.com</a></p>
+</main>
 </body>
 </html>
