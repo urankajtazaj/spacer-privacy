@@ -19,12 +19,19 @@
 <main>
 <h1>Spacer Privacy Policy</h1>
 <p class="meta">Android version</p>
-<p class="meta">Last updated: 28 December 2026</p>
+<p class="meta">Last updated: 31 December 2026</p>
 
-<p>Spacer is a vertical space shooter. This page covers the <strong>Android</strong> version. It explains what the app collects, why, and how you can delete it. The short version: <strong>we do not collect personal data unless you sign in with Google, and then you can delete it from inside the game. The game also shows optional video ads from Unity, which use your device's advertising ID as described in section 3.</strong></p>
+<p>Spacer is a vertical space shooter. This page covers the <strong>Android</strong> version. It explains what the app collects, why, and how you can delete it. The short version: <strong>we collect only anonymous game statistics unless you sign in with Google, and then we also collect your account details, which you can delete from inside the game. The game also shows optional video ads from Unity, which use your device's advertising ID as described in section 3.</strong></p>
 
 <h2>1. Playing without an account</h2>
-<p>Signing in is optional. If you skip it, your progress, rank, medals and settings are stored only on your device. We do not receive them, and the app sends no analytics or profile data to us. Ads (section 3) work with or without an account.</p>
+<p>Signing in is optional. If you skip it, your progress, rank, medals and settings are stored on your device, and the app sends us a small set of <strong>anonymous game statistics</strong> so we can balance the game. To send them, the app creates an anonymous ID with Firebase Authentication (anonymous sign-in). This ID is a random string: it is not linked to your name, email, Google account or advertising ID. We receive:</p>
+<ul>
+  <li>kills, bosses beaten, furthest planet, runs played, best score, time played, longest run, XP, rank, selected ship perk, ships unlocked and number of medals;</li>
+  <li>your best run (score, planet, kills, length and date);</li>
+  <li>how many times you have taken each upgrade;</li>
+  <li>your device's operating system (Android or iOS).</li>
+</ul>
+<p>We do not receive your name, email, saved game, run history, location or advertising ID this way, and no usage events or Firebase Analytics data are collected unless you sign in. If you later sign in with Google, this anonymous profile becomes your account profile (section 2). Ads (section 3) work with or without an account.</p>
 
 <h2>2. If you sign in with Google</h2>
 <p>When you choose "Sign in with Google", the app uses Google Sign-In through Firebase Authentication. From then on, the app collects:</p>
@@ -43,7 +50,7 @@
 <p>Ad data is handled by Unity and is not stored in your Spacer profile. Our own ad-related settings (your personalised or non-personalised choice) are stored only on your device.</p>
 
 <h2>4. Where your data is stored</h2>
-<p>Your profile and stats are stored in Google Firebase (Authentication and Cloud Firestore) under your account ID. Security rules allow only you to read, change or delete your own profile. Usage events are processed by Google Analytics for Firebase. Google acts as our service provider for this data; see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+<p>Your profile and stats are stored in Google Firebase (Authentication and Cloud Firestore) under your account ID, or under your anonymous ID if you have not signed in. Security rules allow only you to read, change or delete your own profile. Usage events are processed by Google Analytics for Firebase. Google acts as our service provider for this data; see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
 
 <h2>5. Google Play Games (Android)</h2>
 <p>The Android version can use Google Play Games Services for leaderboards and achievements. This is a separate Google service with its own sign-in and privacy terms, and it is not stored by us.</p>
@@ -56,11 +63,11 @@
 </ul>
 
 <h2>7. Deleting your data</h2>
-<p>In the game, open <strong>Setup</strong>, then tap <strong>Delete my data</strong> and confirm. This deletes your profile document and your sign-in account. Progress stored on your device stays on your device. Usage events already sent are not linked to your name or email, and are removed automatically by Google Analytics after its retention period (up to 14 months). Signing out stops all further collection.</p>
+<p>In the game, open <strong>Setup</strong>, then tap <strong>Delete my data</strong> and confirm. This deletes your profile document and your sign-in account. Progress stored on your device stays on your device. If you never signed in, your statistics are stored under a random anonymous ID that we cannot link to you, so we cannot look them up for you; uninstalling the app removes the ID from your device on Android and they are no longer updated. If you want them deleted, sign in with Google first and then use <strong>Delete my data</strong>. Usage events already sent are not linked to your name or email, and are removed automatically by Google Analytics after its retention period (up to 14 months). Signing out stops all further collection.</p>
 <p>You can also ask us to delete your data by email (see Contact below).</p>
 
 <h2>8. Retention</h2>
-<p>Your profile is kept until you delete it or ask us to. If you stop using the game, we may remove inactive profiles.</p>
+<p>Your profile, including anonymous statistics, is kept until you delete it or ask us to. If you stop using the game, we may remove inactive profiles.</p>
 
 <h2>9. Children</h2>
 <p>Spacer is not directed at children under 13, and we do not knowingly collect personal data from them or show them personalised ads. If you believe a child has signed in, contact us and we will delete the data.</p>
